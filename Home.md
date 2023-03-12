@@ -1,3 +1,3 @@
-###### Guides
+## Guides
 
 - [Translation Guide](https://github.com/zyrouge/symphony/wiki/Translations)
