@@ -1,1 +1,1 @@
-Welcome to the symphony wiki!
+- [Translation Guide](https://github.com/zyrouge/symphony/wiki/Translations)
