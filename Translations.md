@@ -1,5 +1,4 @@
-> **Note**
-> All the translation files reside inside the [`i18n`](https://github.com/zyrouge/symphony/tree/main/i18n) folder.
+> Note: All the translation files reside inside the [`i18n`](https://github.com/zyrouge/symphony/tree/main/i18n) folder.
 
 ## Adding a new language
 
