@@ -3,7 +3,7 @@
 - Be specific.
 - Make sure that the issue is not a duplicate or has any similar issue.
 
-## Pull Request
+## Pull Requests
 
 - Make sure the code is valuable and performant.
 - Use proper indentation and format code.
