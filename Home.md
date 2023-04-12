@@ -1,2 +1,3 @@
+- [Contribution Guidelines](https://github.com/zyrouge/symphony/wiki/Contributions-Guidelines)
 - [Developer Guide](https://github.com/zyrouge/symphony/wiki/Developer-Guide)
 - [Translations Guide](https://github.com/zyrouge/symphony/wiki/Translations-Guide)
