@@ -1,2 +1,2 @@
-- [Development Guide](https://github.com/zyrouge/symphony/wiki/Development)
-- [Translation Guide](https://github.com/zyrouge/symphony/wiki/Translations)
+- [Developer Guide](https://github.com/zyrouge/symphony/wiki/Developer-Guide)
+- [Translation Guide](https://github.com/zyrouge/symphony/wiki/Translations-Guide)
