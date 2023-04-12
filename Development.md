@@ -10,5 +10,5 @@
 
 ## Building the app
 
-1. Generate the required files.
+1. Generate required files using `npm run prebuild`.
 2. Use `gradlew` or Android Studio to proceed with building/testing.
