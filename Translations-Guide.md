@@ -14,4 +14,4 @@
 ## Good Practices
 
 - Make sure you indent YAML files properly.
-- All the keys are found in [`cli/i18n/keys.json`](https://github.com/zyrouge/symphony/tree/main/cli/i18n/keys.json).
+- All the keys are found in [`i18n/keys.json`](https://github.com/zyrouge/symphony/tree/main/i18n/keys.json).
