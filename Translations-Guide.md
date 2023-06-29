@@ -1,13 +1,17 @@
-> Note: All the translation files reside inside the [`i18n`](https://github.com/zyrouge/symphony/tree/main/i18n) folder.
+## Overview
+
+Symphony uses [Phrasey](https://zyrouge.github.io/phrasey/) for managing translations.
+
+All the translation files reside inside the [`i18n`](https://github.com/zyrouge/symphony/tree/main/i18n) folder.
 
 ## Note to translation contributors
 
-New/Existing translation contributors are encouraged to update the translations regularly. This helps the users of using corresponding language to continue using the app comfortably. English would be used in missing translations.
+New/existing translation contributors are encouraged to update the translations regularly. This helps the users of using corresponding language to continue using the app comfortably. English would be used in missing translations.
 
 ## Adding a new language
 
-1. Create a new file inside the `i18n` folder. The file name must be `<locale_code>.yaml`.
-2. Use the default language translation ([`i18n/en.yaml`](https://github.com/zyrouge/symphony/tree/main/i18n/en.yaml)) as a base to translate.
+1. Create a new file inside the `i18n` folder. The file name must be `<locale_code>.toml`.
+2. Use the default language translation ([`i18n/en.toml`](https://github.com/zyrouge/symphony/tree/main/i18n/en.toml)) as a base to translate.
 
 ## Updating a language file
 
@@ -17,5 +21,5 @@ New/Existing translation contributors are encouraged to update the translations 
 
 ## Good Practices
 
-- Make sure you indent YAML files properly.
-- All the keys are found in [`i18n/keys.json`](https://github.com/zyrouge/symphony/tree/main/i18n/keys.json).
+- Make sure you indent TOML files properly.
+- Translation schema can be found at [`.phrasey/schema.toml`](https://github.com/zyrouge/symphony/tree/main/.phrasey/schema.toml).
