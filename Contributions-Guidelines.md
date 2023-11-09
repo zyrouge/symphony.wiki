@@ -1,7 +1,7 @@
 ## Issues
 
 - Be specific.
-- Make sure that the issue is not a duplicate or has any similar issue.
+- Make sure that there are no similar issues.
 
 ## Pull Requests
 
