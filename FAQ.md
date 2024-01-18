@@ -1,1 +1,3 @@
-TODO
+## Common issues
+
+## Rejected features
